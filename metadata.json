@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Analytics Dashboard",
+  "description": "A comprehensive dashboard for YouTube channel insights using the YouTube Data API v3. Connect your channel to see stats and charts.",
+  "requestFramePermissions": []
+}
